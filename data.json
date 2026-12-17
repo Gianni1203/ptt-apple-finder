@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026/12/16 20:57",
+  "updated_at": "2026/12/17 05:04",
   "data": [
+    {
+      "title": "[販售] iPad Air M3 128G 11 inch 藍色",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797467633.A.F74.html",
+      "date": "12/17",
+      "category": "iPad",
+      "location": "",
+      "price": "$15000"
+    },
+    {
+      "title": "[販售] 台中AirPods 5一般版",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797470139.A.7A7.html",
+      "date": "12/17",
+      "category": "AirPods",
+      "location": "台中",
+      "price": "$3500"
+    },
+    {
+      "title": "[販售] 嘉義 iPhone 17 Pro 256G 宇宙橙",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797470145.A.775.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "嘉義",
+      "price": "$34000"
+    },
+    {
+      "title": "[販售] 桃園 全新 iPhone 18 Pro Max 256GB 銀色",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797471525.A.522.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "桃園",
+      "price": "詳內文"
+    },
+    {
+      "title": "[販售]  桃園 iphone 18 pro 256g 銀",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797471932.A.A8C.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "桃園",
+      "price": "$40000"
+    },
+    {
+      "title": "[販售] 新北iPad mini 6 256GB-WiFi",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797472604.A.8BB.html",
+      "date": "12/17",
+      "category": "iPad",
+      "location": "新北",
+      "price": "$9000"
+    },
+    {
+      "title": "[販售] 台中 Apple Watch ultra3 黑色",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797473396.A.816.html",
+      "date": "12/17",
+      "category": "Apple Watch",
+      "location": "台中",
+      "price": "$17000"
+    },
+    {
+      "title": "[販售] 新竹 iPhone 15pro max 256gb 黑",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797474254.A.639.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "新竹",
+      "price": "詳內文"
+    },
+    {
+      "title": "[販售] 全國 AirPods Pro 2 lightning",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797474519.A.ABF.html",
+      "date": "12/17",
+      "category": "AirPods",
+      "location": "",
+      "price": "$2000"
+    },
+    {
+      "title": "[販售] 台中 AirPods Pro3",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797478944.A.FAF.html",
+      "date": "12/17",
+      "category": "AirPods",
+      "location": "台中",
+      "price": "$5500"
+    },
+    {
+      "title": "[販售] 桃園 iphone 16 plus 256 湖水綠",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797481541.A.802.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "桃園",
+      "price": "$18000"
+    },
+    {
+      "title": "[販售] 台北 iPhone 15 256G 藍",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797482042.A.50B.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "台北",
+      "price": "$10500"
+    },
     {
       "title": "[販售] 台中全新AirPods 5一般版",
       "link": "https://www.ptt.cc/bbs/MacShop/M.1797432029.A.3B1.html",
@@ -90,7 +186,7 @@
       "price": "$12000"
     },
     {
-      "title": "[販售] 雙北 Apple Watch S11 玫瑰金 42mm 全新",
+      "title": "[販售] 雙北 Apple Watch S11 玫瑰金 42mm 暫售",
       "link": "https://www.ptt.cc/bbs/MacShop/M.1797438127.A.9FE.html",
       "date": "12/17",
       "category": "Apple Watch",
@@ -112,6 +208,22 @@
       "category": "iPad",
       "location": "台南",
       "price": "詳內文"
+    },
+    {
+      "title": "[販售] 彰化台中淡水 Mac Mini M6  16gb/256gb",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797461355.A.5BF.html",
+      "date": "12/17",
+      "category": "MacBook",
+      "location": "台中",
+      "price": "$26000"
+    },
+    {
+      "title": "[販售]  iPhone 15pro max 256gb 原鈦",
+      "link": "https://www.ptt.cc/bbs/MacShop/M.1797461462.A.710.html",
+      "date": "12/17",
+      "category": "iPhone",
+      "location": "",
+      "price": "$18000"
     },
     {
       "title": "[販售] 嘉義 全新iPhone 17 黑色 256GB",
@@ -722,7 +834,7 @@
       "price": "$16000"
     },
     {
-      "title": "[販售] 台北 iphone Duo 256GB 星光白",
+      "title": "[販售] 台北 售出iphone Duo 256GB 星光白",
       "link": "https://www.ptt.cc/bbs/MacShop/M.1797325358.A.E75.html",
       "date": "12/15",
       "category": "iPhone",
@@ -818,7 +930,7 @@
       "price": "$76900"
     },
     {
-      "title": "[販售] 台中AirPods Pro 3",
+      "title": "[販售] 台中AirPods Pro 3（售出）",
       "link": "https://www.ptt.cc/bbs/MacShop/M.1797311835.A.660.html",
       "date": "12/15",
       "category": "AirPods",
@@ -882,7 +994,7 @@
       "price": "$8000"
     },
     {
-      "title": "[販售] 雙北 AirPods 5 無線版",
+      "title": "[販售] 雙北 AirPods 5 無線版（售出）",
       "link": "https://www.ptt.cc/bbs/MacShop/M.1797265067.A.67B.html",
       "date": "12/15",
       "category": "AirPods",
@@ -943,7 +1055,7 @@
       "date": "12/15",
       "category": "iPhone",
       "location": "",
-      "price": "$29000"
+      "price": "詳內文"
     },
     {
       "title": "[販售] 新竹 iPad mini 8 128g WiFi",
@@ -976,134 +1088,6 @@
       "category": "iPhone",
       "location": "高雄",
       "price": "$5000"
-    },
-    {
-      "title": "[販售] 全國Apple Watch 黑色原廠錶帶 42mm",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797252781.A.173.html",
-      "date": "12/14",
-      "category": "Apple Watch",
-      "location": "",
-      "price": "$700"
-    },
-    {
-      "title": "[販售] 高雄 iPhone 16Pro Max 512G 原鈦色",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797253583.A.F23.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "高雄",
-      "price": "$22000"
-    },
-    {
-      "title": "[販售] 台中 iPhone 18 pro max 256G 冰川藍色",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797253745.A.9BE.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "台中",
-      "price": "$45000"
-    },
-    {
-      "title": "[販售] 全國Apple Watch SE3 40mm  星光色（售出）",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797254194.A.52A.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "",
-      "price": "詳內文"
-    },
-    {
-      "title": "[販售] 全國 iPad 11 A16 128G Wi-Fi 銀",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797255479.A.05A.html",
-      "date": "12/14",
-      "category": "iPad",
-      "location": "",
-      "price": "$12000"
-    },
-    {
-      "title": "[販售] 雙北 MacBook Pro 14吋 M2 Pro 16G/1T 銀",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797255930.A.5E5.html",
-      "date": "12/14",
-      "category": "MacBook",
-      "location": "",
-      "price": "詳內文"
-    },
-    {
-      "title": "[販售] 新北 iPhone 16 pro 128G 沙漠金",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797256006.A.8E3.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "新北",
-      "price": "$17000"
-    },
-    {
-      "title": "[販售] 台北 iPhone 15 Pro Max 256G 銀色",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797258736.A.35A.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "台北",
-      "price": "$18000"
-    },
-    {
-      "title": "[販售] (暫售）台北2021 Macbook Pro M1 Pro 1",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797259380.A.00D.html",
-      "date": "12/14",
-      "category": "MacBook",
-      "location": "台北",
-      "price": "$23000"
-    },
-    {
-      "title": "[販售] 中彰 二手iphone 13 pro max 256g",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797259508.A.A49.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "",
-      "price": "$7500"
-    },
-    {
-      "title": "[販售] 全國 iPhone16 plus 256g 粉紅色",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797259571.A.F11.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "",
-      "price": "$19000"
-    },
-    {
-      "title": "[販售] 新竹 iphone 16 pro max 256g 沙漠鈦 92",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797261265.A.325.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "新竹",
-      "price": "$23000"
-    },
-    {
-      "title": "[販售] 高雄iPad 11 A16 128G WiFi 銀色",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797262255.A.D0A.html",
-      "date": "12/14",
-      "category": "iPad",
-      "location": "高雄",
-      "price": "$12000"
-    },
-    {
-      "title": "[販售] 台中 Apple Watch Ultra 3 黑色 越野錶環",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797263020.A.FB1.html",
-      "date": "12/14",
-      "category": "Apple Watch",
-      "location": "台中",
-      "price": "$19500"
-    },
-    {
-      "title": "[販售] 台北 Iphone 18 Pro 512G 銀色",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797263203.A.74A.html",
-      "date": "12/14",
-      "category": "iPhone",
-      "location": "台北",
-      "price": "$47000"
-    },
-    {
-      "title": "[販售]桃園MBP 16’’ M3 Pro滿血版18G/512G",
-      "link": "https://www.ptt.cc/bbs/MacShop/M.1797264048.A.DAB.html",
-      "date": "12/15",
-      "category": "MacBook",
-      "location": "桃園",
-      "price": "$42000"
     }
   ]
 }
